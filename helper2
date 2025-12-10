@@ -1,1 +1,3 @@
 a = "welocome to helper 2"
+
+print(a)
